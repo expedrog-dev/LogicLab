@@ -2,7 +2,7 @@
 
 Um laboratório de lógica proposicional criado por **Pedro Henrique Santos Garcia e Gaby (Gabryella Cortes)**.
 
-[Abrir o LogicLab](https://expedrog-dev.github.io/logiclab/) · [Conhecer o projeto](https://expedrog-dev.github.io/portfolio/projetos/quiz-logica.html)
+[Abrir o LogicLab](https://expedrog-dev.github.io/LogicLab/) · [Conhecer o projeto](https://expedrog-dev.github.io/portfolio/projetos/quiz-logica.html)
 
 ## Experimente
 
@@ -45,7 +45,7 @@ Com Playwright instalado e Google Chrome disponível:
 
 ```sh
 node tests/browser.cjs
-QUIZ_URL=https://expedrog-dev.github.io/logiclab/ node tests/browser.cjs
+QUIZ_URL=https://expedrog-dev.github.io/LogicLab/ node tests/browser.cjs
 ```
 
 Por padrão, o teste usa `http://127.0.0.1:4174/`. `QA_OUTPUT` seleciona a pasta de relatórios e capturas; `SOURCE_JS` permite comparar as 36 questões com o JavaScript original. Não são necessários serviços externos para usar o quiz. A verificação responsiva em Chrome não substitui testes em aparelhos físicos ou em Safari/Firefox.
